@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaffCurve — Caffeine Tracker</title>
+<meta name="description" content="CaffCurve — caffeine half-life tracker for iPhone and Apple Watch.">
+<style>
+:root{color-scheme:light dark;--bg:#fbf8f5;--fg:#2b211b;--muted:#6f625a;--accent:#8a5a3b;--card:#fff;--line:#e7ddd5}
+@media (prefers-color-scheme:dark){:root{--bg:#171310;--fg:#f1e9e3;--muted:#b3a59b;--accent:#d39b72;--card:#221c18;--line:#3a302a}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans","Noto Sans CJK",sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.brand{font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}.brand span{color:var(--accent)}
+nav.lang{display:flex;flex-wrap:wrap;gap:6px}nav.lang a{padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px}
+nav.lang a:hover,nav.lang a:focus{border-color:var(--accent);color:var(--accent)}
+section.l{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 24px 24px;margin-top:16px}
+section.l:target,section.l.show{display:block}h1{font-size:28px;line-height:1.25}h2{font-size:19px;margin-top:28px}
+a{color:var(--accent)}.muted{color:var(--muted);font-size:14px}ul{padding-left:22px}footer{margin-top:32px;text-align:center}footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<!-- Owner: Claude Code (Fullstack-Engineer). Static page, no external resources; deployable as-is to any static host. -->
+<main>
+<header><a class="brand" href="index.html">Caff<span>Curve</span></a><nav class="lang" aria-label="Language"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#ja" hreflang="ja" lang="ja">日本語</a></nav></header>
+<section class="l" id="en" lang="en"><h1>CaffCurve</h1><p><strong>Know when it's safe to sleep.</strong> Log a coffee in 3 seconds and see how much caffeine is left in your body, when it will drop below your sleep threshold, and the latest time you can have another cup.</p>
+<ul><li>One-tap logging for 12 common drinks, plus your own custom drinks</li><li>Caffeine curve for the past 12 h and next 24 h</li><li>Safe-to-sleep time and caffeine curfew</li><li>Widgets, Live Activity and Apple Watch</li><li>No account, no ads, no tracking — your data stays on your devices and in your private iCloud</li></ul>
+<h2>Support</h2><p><strong>How is the number calculated?</strong> Each drink is absorbed over 45 minutes and then eliminated with your half-life (default 5 h, adjustable 2–10 h in Settings).</p>
+<p><strong>How do I restore Pro?</strong> Open Settings › Restore Purchases while signed in with the Apple Account you purchased with.</p>
+<p><strong>How do I cancel a subscription?</strong> Settings › [your name] › Subscriptions on your iPhone.</p>
+<p><strong>Apple Health?</strong> Optional. Sleep Analysis is read to estimate bedtime; Pro can save drinks as Dietary Caffeine. Revoke any time in the Health app.</p>
+<p>For additional help, email <a href="mailto:spirit.nj@gmail.com">spirit.nj@gmail.com</a>.</p>
+<p class="muted">Estimates for reference only. Not medical advice.</p><footer class="muted"><a href="index.html#en">Home</a><a href="privacy.html#en">Privacy Policy</a><a href="terms.html#en">Terms of Service</a></footer></section><section class="l" id="zh-Hans" lang="zh-Hans"><h1>CaffCurve 咖啡因曲线</h1><p><strong>知道今晚几点能安心入睡。</strong>3 秒记录一杯咖啡，看清体内还剩多少咖啡因、什么时候降到睡眠阈值以下，以及今天最晚还能喝一杯的时间。</p>
+<ul><li>12 种常见饮品一键记录，还可添加自定义饮品</li><li>过去 12 小时 + 未来 24 小时咖啡因曲线</li><li>安全入睡时间与咖啡截止时间</li><li>小组件、实时活动与 Apple Watch</li><li>无需注册、无广告、无追踪——数据只在你的设备和你自己的 iCloud 私有空间</li></ul>
+<h2>支持</h2><p><strong>数值怎么算的？</strong>每杯饮品按 45 分钟吸收，然后按你的半衰期衰减（默认 5 小时，可在设置中调为 2–10 小时）。</p>
+<p><strong>如何恢复 Pro？</strong>使用购买时的 Apple 账户登录，打开“设置 › 恢复购买”。</p>
+<p><strong>如何取消订阅？</strong>在 iPhone 上前往“设置 › [你的姓名] › 订阅”。</p>
+<p><strong>Apple 健康？</strong>可选。读取“睡眠分析”以推算就寝时间；Pro 可把饮品写入“膳食咖啡因”。可随时在“健康”App 中撤销。</p>
+<p>如需帮助，请发邮件至 <a href="mailto:spirit.nj@gmail.com">spirit.nj@gmail.com</a>。</p>
+<p class="muted">仅供参考，非医疗建议。</p><footer class="muted"><a href="index.html#zh-Hans">首页</a><a href="privacy.html#zh-Hans">隐私政策</a><a href="terms.html#zh-Hans">服务条款</a></footer></section><section class="l" id="zh-Hant" lang="zh-Hant"><h1>CaffCurve 咖啡因曲線</h1><p><strong>知道今晚幾點能安心入睡。</strong>3 秒記錄一杯咖啡，看清體內還剩多少咖啡因、什麼時候降到睡眠閾值以下，以及今天最晚還能喝一杯的時間。</p>
+<ul><li>12 種常見飲品一鍵記錄，也可新增自訂飲品</li><li>過去 12 小時 + 未來 24 小時咖啡因曲線</li><li>安全入睡時間與咖啡截止時間</li><li>小工具、即時動態與 Apple Watch</li><li>無需註冊、無廣告、無追蹤——資料只在你的裝置與你自己的 iCloud 私人空間</li></ul>
+<h2>支援</h2><p><strong>數值怎麼算？</strong>每杯飲品以 45 分鐘吸收，之後依你的半衰期衰減（預設 5 小時，可在設定中調整為 2–10 小時）。</p>
+<p><strong>如何恢復 Pro？</strong>使用購買時的 Apple 帳號登入，開啟「設定 › 回復購買」。</p>
+<p><strong>如何取消訂閱？</strong>在 iPhone 上前往「設定 › [你的名稱] › 訂閱項目」。</p>
+<p><strong>Apple 健康？</strong>選用。讀取「睡眠分析」以推算就寢時間；Pro 可將飲品寫入「膳食咖啡因」。可隨時在「健康」App 中撤銷。</p>
+<p>如需協助，請寄信至 <a href="mailto:spirit.nj@gmail.com">spirit.nj@gmail.com</a>。</p>
+<p class="muted">僅供參考，非醫療建議。</p><footer class="muted"><a href="index.html#zh-Hant">首頁</a><a href="privacy.html#zh-Hant">隱私權政策</a><a href="terms.html#zh-Hant">服務條款</a></footer></section><section class="l" id="ja" lang="ja"><h1>CaffCurve</h1><p><strong>いつ眠れるかがわかる。</strong>コーヒーを 3 秒で記録して、体内に残るカフェイン量、睡眠しきい値を下回る時刻、今日あと 1 杯飲める最終時刻をチェックできます。</p>
+<ul><li>よく飲む 12 種類のドリンクをワンタップで記録、カスタムドリンクも追加可能</li><li>過去 12 時間と今後 24 時間のカフェイン曲線</li><li>安眠できる時刻とカフェインの締め切り</li><li>ウィジェット、ライブアクティビティ、Apple Watch</li><li>アカウント不要・広告なし・トラッキングなし — データはあなたのデバイスとご自身の iCloud にのみ保存</li></ul>
+<h2>サポート</h2><p><strong>数値の計算方法は？</strong>各ドリンクは 45 分かけて吸収され、その後あなたの半減期（初期値 5 時間、設定で 2〜10 時間に調整可能）で減少します。</p>
+<p><strong>Pro を復元するには？</strong>購入時の Apple アカウントでサインインし、「設定 › 購入を復元」を開きます。</p>
+<p><strong>サブスクリプションを解約するには？</strong>iPhone の「設定 › [ユーザ名] › サブスクリプション」から解約できます。</p>
+<p><strong>Apple ヘルスケアは？</strong>任意です。就寝時刻の推定に「睡眠分析」を読み取り、Pro ではドリンクを「カフェイン」として保存できます。ヘルスケア App でいつでも取り消せます。</p>
+<p>サポートへのお問い合わせは <a href="mailto:spirit.nj@gmail.com">spirit.nj@gmail.com</a> までご連絡ください。</p>
+<p class="muted">参考用の推定値です。医学的アドバイスではありません。</p><footer class="muted"><a href="index.html#ja">ホーム</a><a href="privacy.html#ja">プライバシーポリシー</a><a href="terms.html#ja">利用規約</a></footer></section>
+<noscript><p class="muted">English · 简体中文 · 繁體中文 · 日本語 — use the language links above.</p></noscript>
+</main>
+<script>
+(function(){var ids=['en','zh-Hans','zh-Hant','ja'];function pick(){var h=location.hash.slice(1);if(ids.indexOf(h)>=0)return h;
+var n=(navigator.language||'en').toLowerCase();if(n.indexOf('zh')===0){return /(tw|hk|mo|hant)/.test(n)?'zh-Hant':'zh-Hans'}if(n.indexOf('ja')===0)return 'ja';return 'en'}
+function show(){var id=pick();ids.forEach(function(i){var s=document.getElementById(i);if(s)s.classList.toggle('show',i===id)});document.documentElement.lang=id}
+window.addEventListener('hashchange',show);show()})();
+</script>
+<p><a href="support.html">Support / 技术支持</a></p></body>
+</html>
